@@ -1,0 +1,12 @@
+# The key the releases are signed with, and its passwords: private. A
+# version of your own is signed with a key of your own (README.md).
+/signing/
+*.jks
+*.keystore
+
+# Build outputs, and the machine's own settings
+/.gradle/
+/.kotlin/
+/build/
+/app/build/
+/local.properties
