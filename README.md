@@ -92,3 +92,14 @@ The texts are in `app/src/main/res/values-<language>/strings.xml`, English
 (`values/`) being the reference. The path of the console's settings
 (`remote_path`) uses the words Quran-ps4 shows in that language. The remote
 control's own texts come from the console.
+
+## License
+
+[GPLNC-1.0](LICENSE): the [GNU GPL, version 3](docs/GPL-3.0.txt), plus the
+[No-Claude Clause](https://github.com/CodeOfMe/GPLNC), which grants no right
+to Anthropic, its models or its products. Anyone else may use, study, change
+and share the code; a version that is distributed comes with its source,
+under the same license. It covers every version, 1.0 included.
+
+Gradle's wrapper (`gradle/`, `gradlew`) and Kotlin's library keep their own,
+Apache-2.0.
