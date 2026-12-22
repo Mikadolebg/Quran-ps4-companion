@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Quran Companion</string>
+    <!-- Where Quran turns its remote control on, in its own words. -->
+    <string name="remote_path">“Settings → Service → Remote control”</string>
+    <string name="choose">Choose a console</string>
+    <string name="searching">Looking for consoles…</string>
+    <string name="none">No console found</string>
+    <string name="none_how">On the PS4, open Quran, then turn on %s. The console and this device must be on the same network.</string>
+    <string name="remote_off">%s: the remote control is off</string>
+    <string name="remote_off_how">On the console, open Quran, then turn on %s.</string>
+    <string name="offline">No local network</string>
+    <string name="offline_how">Connect this device to the same network as the console.</string>
+    <string name="search_again">Search again</string>
+    <string name="back">Back to the consoles</string>
+    <string name="gone">%s does not answer</string>
+    <string name="gone_how">Check that the console is on, and in Quran that %s is on.</string>
+    <string name="retry">Retry</string>
+</resources>

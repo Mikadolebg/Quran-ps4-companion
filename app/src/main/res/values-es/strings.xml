@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">«Ajustes → Servicio → Control remoto»</string>
+    <string name="choose">Elige una consola</string>
+    <string name="searching">Buscando consolas…</string>
+    <string name="none">No se encontró ninguna consola</string>
+    <string name="none_how">En la PS4, abre Quran y activa %s. La consola y este dispositivo deben estar en la misma red.</string>
+    <string name="remote_off">%s: el control remoto está apagado</string>
+    <string name="remote_off_how">En la consola, abre Quran y activa %s.</string>
+    <string name="offline">Sin red local</string>
+    <string name="offline_how">Conecta este dispositivo a la misma red que la consola.</string>
+    <string name="search_again">Buscar de nuevo</string>
+    <string name="back">Volver a las consolas</string>
+    <string name="gone">%s no responde</string>
+    <string name="gone_how">Comprueba que la consola está encendida y que, en Quran, %s está activado.</string>
+    <string name="retry">Reintentar</string>
+</resources>

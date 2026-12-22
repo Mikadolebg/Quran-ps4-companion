@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Remote" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/band</item>
+        <item name="android:colorAccent">@color/band</item>
+        <item name="android:textColorPrimary">@color/text</item>
+        <item name="android:textColorSecondary">@color/text_2</item>
+        <item name="android:windowBackground">@drawable/screen</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/background</item>
+        <item name="android:statusBarColor">@color/band</item>
+        <item name="android:navigationBarColor">@color/background_deep</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <!-- The page is light whatever the system's theme: so is the app. -->
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+    </style>
+
+    <style name="BandButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:background">@drawable/press_on_band</item>
+        <item name="android:scaleType">center</item>
+    </style>
+
+    <style name="Message">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxWidth">480dp</item>
+    </style>
+
+    <style name="Message.Title">
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Message.How">
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:lineSpacingMultiplier">1.15</item>
+        <item name="android:textColor">@color/text_2</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Message.Button">
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:background">@drawable/button</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/band_text</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+</resources>

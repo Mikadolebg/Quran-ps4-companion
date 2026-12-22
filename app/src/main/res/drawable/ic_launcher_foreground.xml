@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- An open book on its stand, as on the console and its page. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="84"
+        android:scaleY="84"
+        android:translateX="54"
+        android:translateY="14.73">
+        <path
+            android:pathData="M-.25,.47L.19,.69M.25,.47L-.19,.69"
+            android:strokeWidth=".036"
+            android:strokeColor="#d4a63a" />
+        <path
+            android:fillColor="#1f7a5a"
+            android:pathData="M0,.315L-.315,.255V.525L0,.585L.315,.525V.255z" />
+        <path
+            android:fillColor="#f6f1e4"
+            android:pathData="M0,.3L-.29,.245V.505L0,.56L.29,.505V.245z" />
+        <path
+            android:pathData="M.045,.325L.245,.287M.045,.359L.245,.321M.045,.393L.245,.355M.045,.427L.245,.389M.045,.461L.245,.423M.045,.495L.245,.457M-.045,.325L-.245,.287M-.045,.359L-.245,.321M-.045,.393L-.245,.355M-.045,.427L-.245,.389M-.045,.461L-.245,.423M-.045,.495L-.245,.457"
+            android:strokeWidth=".007"
+            android:strokeColor="#b8a886" />
+        <path
+            android:pathData="M0,.3V.56"
+            android:strokeWidth=".006"
+            android:strokeColor="#c9bc9e" />
+    </group>
+</vector>

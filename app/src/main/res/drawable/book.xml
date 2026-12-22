@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launcher icon's book alone, for the band. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <group
+        android:scaleX="66"
+        android:scaleY="66"
+        android:translateX="24"
+        android:translateY="-6.86">
+        <path
+            android:pathData="M-.25,.47L.19,.69M.25,.47L-.19,.69"
+            android:strokeWidth=".036"
+            android:strokeColor="#d4a63a" />
+        <path
+            android:fillColor="#1f7a5a"
+            android:pathData="M0,.315L-.315,.255V.525L0,.585L.315,.525V.255z" />
+        <path
+            android:fillColor="#f6f1e4"
+            android:pathData="M0,.3L-.29,.245V.505L0,.56L.29,.505V.245z" />
+        <path
+            android:pathData="M.045,.325L.245,.287M.045,.359L.245,.321M.045,.393L.245,.355M.045,.427L.245,.389M.045,.461L.245,.423M.045,.495L.245,.457M-.045,.325L-.245,.287M-.045,.359L-.245,.321M-.045,.393L-.245,.355M-.045,.427L-.245,.389M-.045,.461L-.245,.423M-.045,.495L-.245,.457"
+            android:strokeWidth=".007"
+            android:strokeColor="#b8a886" />
+        <path
+            android:pathData="M0,.3V.56"
+            android:strokeWidth=".006"
+            android:strokeColor="#c9bc9e" />
+    </group>
+</vector>

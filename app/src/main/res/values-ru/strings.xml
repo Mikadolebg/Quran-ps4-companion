@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">«Настройки → Служба → Удалённое управление»</string>
+    <string name="choose">Выберите консоль</string>
+    <string name="searching">Поиск консолей…</string>
+    <string name="none">Консоли не найдены</string>
+    <string name="none_how">На PS4 откройте Quran и включите %s. Консоль и это устройство должны быть в одной сети.</string>
+    <string name="remote_off">%s: удалённое управление выключено</string>
+    <string name="remote_off_how">На консоли откройте Quran и включите %s.</string>
+    <string name="offline">Нет локальной сети</string>
+    <string name="offline_how">Подключите это устройство к той же сети, что и консоль.</string>
+    <string name="search_again">Искать снова</string>
+    <string name="back">Назад к консолям</string>
+    <string name="gone">%s не отвечает</string>
+    <string name="gone_how">Проверьте, что консоль включена, а в Quran включено %s.</string>
+    <string name="retry">Повторить</string>
+</resources>

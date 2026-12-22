@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">„Einstellungen → Dienst → Fernsteuerung“</string>
+    <string name="choose">Wähle eine Konsole</string>
+    <string name="searching">Konsolen werden gesucht …</string>
+    <string name="none">Keine Konsole gefunden</string>
+    <string name="none_how">Öffne Quran auf der PS4 und schalte %s ein. Die Konsole und dieses Gerät müssen im selben Netzwerk sein.</string>
+    <string name="remote_off">%s: Die Fernsteuerung ist aus</string>
+    <string name="remote_off_how">Öffne Quran auf der Konsole und schalte %s ein.</string>
+    <string name="offline">Kein lokales Netzwerk</string>
+    <string name="offline_how">Verbinde dieses Gerät mit demselben Netzwerk wie die Konsole.</string>
+    <string name="search_again">Erneut suchen</string>
+    <string name="back">Zurück zu den Konsolen</string>
+    <string name="gone">%s antwortet nicht</string>
+    <string name="gone_how">Prüfe, ob die Konsole an ist und in Quran %s eingeschaltet ist.</string>
+    <string name="retry">Erneut versuchen</string>
+</resources>

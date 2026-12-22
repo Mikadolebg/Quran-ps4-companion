@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">“设置 → 服务 → 远程控制”</string>
+    <string name="choose">选择一台主机</string>
+    <string name="searching">正在查找主机…</string>
+    <string name="none">未找到主机</string>
+    <string name="none_how">在 PS4 上打开 Quran，然后开启 %s。主机和本设备必须在同一网络中。</string>
+    <string name="remote_off">%s：远程控制已关闭</string>
+    <string name="remote_off_how">在主机上打开 Quran，然后开启 %s。</string>
+    <string name="offline">没有本地网络</string>
+    <string name="offline_how">请将本设备连接到与主机相同的网络。</string>
+    <string name="search_again">重新查找</string>
+    <string name="back">返回主机列表</string>
+    <string name="gone">%s 没有响应</string>
+    <string name="gone_how">请确认主机已开机，并且在 Quran 中已开启 %s。</string>
+    <string name="retry">重试</string>
+</resources>

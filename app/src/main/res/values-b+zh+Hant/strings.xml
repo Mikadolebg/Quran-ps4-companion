@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">「設定 → 服務 → 遠端控制」</string>
+    <string name="choose">選擇一台主機</string>
+    <string name="searching">正在尋找主機…</string>
+    <string name="none">找不到主機</string>
+    <string name="none_how">在 PS4 上開啟 Quran，然後啟用 %s。主機和本裝置必須在同一個網路中。</string>
+    <string name="remote_off">%s：遠端控制已關閉</string>
+    <string name="remote_off_how">在主機上開啟 Quran，然後啟用 %s。</string>
+    <string name="offline">沒有區域網路</string>
+    <string name="offline_how">請將本裝置連接到與主機相同的網路。</string>
+    <string name="search_again">重新尋找</string>
+    <string name="back">返回主機清單</string>
+    <string name="gone">%s 沒有回應</string>
+    <string name="gone_how">請確認主機已開機，並且在 Quran 中已啟用 %s。</string>
+    <string name="retry">重試</string>
+</resources>

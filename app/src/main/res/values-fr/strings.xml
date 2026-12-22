@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">« Paramètres → Service → Contrôle à distance »</string>
+    <string name="choose">Choisissez une console</string>
+    <string name="searching">Recherche des consoles…</string>
+    <string name="none">Aucune console trouvée</string>
+    <string name="none_how">Sur la PS4, ouvrez Quran, puis activez %s. La console et cet appareil doivent être sur le même réseau.</string>
+    <string name="remote_off">%s : le contrôle à distance est éteint</string>
+    <string name="remote_off_how">Sur la console, ouvrez Quran, puis activez %s.</string>
+    <string name="offline">Pas de réseau local</string>
+    <string name="offline_how">Connectez cet appareil au même réseau que la console.</string>
+    <string name="search_again">Chercher à nouveau</string>
+    <string name="back">Retour aux consoles</string>
+    <string name="gone">%s ne répond pas</string>
+    <string name="gone_how">Vérifiez que la console est allumée et que, dans Quran, %s est activé.</string>
+    <string name="retry">Réessayer</string>
+</resources>

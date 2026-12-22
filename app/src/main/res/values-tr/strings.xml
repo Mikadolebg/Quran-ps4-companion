@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">“Ayarlar → Hizmet → Uzaktan kumanda”</string>
+    <string name="choose">Bir konsol seçin</string>
+    <string name="searching">Konsollar aranıyor…</string>
+    <string name="none">Konsol bulunamadı</string>
+    <string name="none_how">PS4’te Quran’ı açın, ardından şunu etkinleştirin: %s. Konsol ve bu cihaz aynı ağda olmalıdır.</string>
+    <string name="remote_off">%s: uzaktan kumanda kapalı</string>
+    <string name="remote_off_how">Konsolda Quran’ı açın, ardından şunu etkinleştirin: %s.</string>
+    <string name="offline">Yerel ağ yok</string>
+    <string name="offline_how">Bu cihazı konsolla aynı ağa bağlayın.</string>
+    <string name="search_again">Yeniden ara</string>
+    <string name="back">Konsollara dön</string>
+    <string name="gone">%s yanıt vermiyor</string>
+    <string name="gone_how">Konsolun açık olduğunu ve Quran’da şunun etkin olduğunu denetleyin: %s.</string>
+    <string name="retry">Yeniden dene</string>
+</resources>

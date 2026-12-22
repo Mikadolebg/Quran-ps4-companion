@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Beside the list, so that its rows stay readable on a wide screen. -->
+    <dimen name="side">64dp</dimen>
+</resources>

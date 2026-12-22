@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The remote control page's own colours. -->
+<resources>
+    <color name="band">#0075c5</color>
+    <color name="band_text">#ffffff</color>
+    <color name="band_text_2">#cfe5f7</color>
+    <color name="background">#f7fbff</color>
+    <color name="background_deep">#e6eff8</color>
+    <color name="card">#ffffff</color>
+    <color name="text">#002159</color>
+    <color name="text_2">#5f6b7b</color>
+    <color name="pressed">#1f0075c5</color>
+    <color name="pressed_on_band">#33ffffff</color>
+</resources>

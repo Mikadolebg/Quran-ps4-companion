@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remote_path">«الإعدادات، الخدمة، التحكم عن بعد»</string>
+    <string name="choose">اختر جهازًا</string>
+    <string name="searching">جارٍ البحث عن الأجهزة…</string>
+    <string name="none">لم يُعثر على أي جهاز</string>
+    <string name="none_how">على PS4، افتح Quran ثم فعّل %s. يجب أن يكون جهاز الألعاب وهذا الجهاز على الشبكة نفسها.</string>
+    <string name="remote_off">%s: التحكم عن بعد متوقف</string>
+    <string name="remote_off_how">على جهاز الألعاب، افتح Quran ثم فعّل %s.</string>
+    <string name="offline">لا توجد شبكة محلية</string>
+    <string name="offline_how">صِل هذا الجهاز بالشبكة نفسها التي يتصل بها جهاز الألعاب.</string>
+    <string name="search_again">البحث مجددًا</string>
+    <string name="back">العودة إلى الأجهزة</string>
+    <string name="gone">%s لا يستجيب</string>
+    <string name="gone_how">تأكد من أن جهاز الألعاب يعمل ومن أن %s مفعّل في Quran.</string>
+    <string name="retry">إعادة المحاولة</string>
+</resources>
