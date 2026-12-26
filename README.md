@@ -3,6 +3,11 @@
 Control [Quran-ps4](https://github.com/Mikadolebg/Quran-ps4) from your
 Android phone or tablet.
 
+<p>
+  <img src="docs/screenshots/consoles.png" alt="The PS4s found on the network" width="480"><br>
+  <img src="docs/screenshots/remote.png" alt="The remote control" width="480">
+</p>
+
 [Quran-ps4](https://github.com/Mikadolebg/Quran-ps4) is my app to listen to
 the Quran on a jailbroken PS4. This one finds the console on your Wi-Fi, so
 you don't have to type its address. Tap it and you have the whole remote
